@@ -1,0 +1,21 @@
+# Gradle / Fabric Loom build outputs
+.gradle/
+build/
+run/
+out/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Binaries (keep gradle wrapper jar)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.log
+*.tmp
+
+# Internal deployment logs (contains server IPs/paths)
+DEPLOYMENT-*.md

@@ -1,0 +1,13 @@
+{
+	"vehicles": [],
+	"signs": [
+		{"id": "mtrsignage_line", "textureResource": "mtr:textures/block/sign/line.png", "customText": "sign.mtrsignage.line", "small": true, "flipCustomText": false},
+		{"id": "mtrsignage_line_flipped", "textureResource": "mtr:textures/block/sign/line.png", "customText": "sign.mtrsignage.line", "small": true, "flipCustomText": true},
+		{"id": "mtrsignage_platform", "textureResource": "mtr:textures/block/sign/platform.png", "customText": "sign.mtrsignage.platform", "small": true, "flipCustomText": false},
+		{"id": "mtrsignage_platform_flipped", "textureResource": "mtr:textures/block/sign/platform.png", "customText": "sign.mtrsignage.platform", "small": true, "flipCustomText": true},
+		{"id": "mtrsignage_platform_id", "textureResource": "mtrsignage:textures/sign/platform_id.png", "small": true, "flipTexture": false}
+	],
+	"rails": [],
+	"objects": [],
+	"lifts": []
+}

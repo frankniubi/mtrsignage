@@ -1,0 +1,17 @@
+{
+	"block.mtrsignage.exit_board": "Exit Information Board",
+	"sign.mtrsignage.line": "Line (this slot)",
+	"sign.mtrsignage.platform": "Platform (this slot)",
+	"gui.mtrsignage.exit_board.title": "Exit Information Board",
+	"gui.mtrsignage.exit_board.width": "Width (blocks)",
+	"gui.mtrsignage.exit_board.height": "Height (blocks)",
+	"gui.mtrsignage.exit_board.header": "Show header row",
+	"gui.mtrsignage.exit_board.header_text": "Header text (use | for languages)",
+	"gui.mtrsignage.exit_board.all_exits": "All exits",
+	"gui.mtrsignage.exit_board.clear_exits": "Clear all",
+	"gui.mtrsignage.exit_board.no_exits": "No station exits at this location",
+	"gui.mtrsignage.exit_board.group_hint": "Select a letter for its exits; hover for names",
+	"gui.mtrsignage.exit_board.selected_count": "Selected exits: %s / %s",
+	"gui.mtrsignage.exit_board.previous": "Previous page",
+	"gui.mtrsignage.exit_board.next": "Next page"
+}

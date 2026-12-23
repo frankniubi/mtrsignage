@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "ai.frankrail.mtrsignage.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"RailwaySignTextDataMixin"
+	],
+	"client": [
+		"RailwaySignScreenMixin",
+		"RenderRailwaySignMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "mtrsignage",
+	"version": "${version}",
+	"name": "MTR Signage",
+	"description": "Exit information boards and per-slot line / platform railway sign slots for Minecraft Transit Railway.",
+	"authors": ["FrankRail"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["ai.frankrail.mtrsignage.MtrSignage"],
+		"client": ["ai.frankrail.mtrsignage.client.MtrSignageClient"]
+	},
+	"mixins": ["mtrsignage.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"mtr": ">=4.0.5 <4.1",
+		"fabric-api": "*"
+	}
+}

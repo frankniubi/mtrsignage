@@ -1,0 +1,17 @@
+{
+	"block.mtrsignage.exit_board": "出口展板",
+	"sign.mtrsignage.line": "路线|Line",
+	"sign.mtrsignage.platform": "月台|Platform",
+	"gui.mtrsignage.exit_board.title": "出口展板",
+	"gui.mtrsignage.exit_board.width": "宽（方块）",
+	"gui.mtrsignage.exit_board.height": "高（方块）",
+	"gui.mtrsignage.exit_board.header": "显示标题行",
+	"gui.mtrsignage.exit_board.header_text": "标题文字（用 | 分隔语言）",
+	"gui.mtrsignage.exit_board.all_exits": "全部出口",
+	"gui.mtrsignage.exit_board.no_exits": "此位置没有车站出口",
+	"gui.mtrsignage.exit_board.clear_exits": "清空选择",
+	"gui.mtrsignage.exit_board.group_hint": "选字母包含子出口 · 悬停查看完整名称",
+	"gui.mtrsignage.exit_board.selected_count": "已选出口：%s / %s",
+	"gui.mtrsignage.exit_board.previous": "上一页",
+	"gui.mtrsignage.exit_board.next": "下一页"
+}
