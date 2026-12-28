@@ -3,7 +3,7 @@
 	"id": "mtrsignage",
 	"version": "${version}",
 	"name": "MTR Signage",
-	"description": "Exit information boards and per-slot line / platform railway sign slots for Minecraft Transit Railway.",
+	"description": "Exit information boards and per-slot line / platform / exit railway sign slots for Minecraft Transit Railway.",
 	"authors": ["FrankRail"],
 	"license": "MIT",
 	"environment": "*",

@@ -7,6 +7,12 @@ It compiles against `../frankrailai/testenv/prodlike/mods/MTR-…-destination-si
 Install on the server **and on every player's client** (it registers a block and client-side renderers/mixins; Fabric registry
 sync refuses clients without it).
 
+## 0.1.4 — exits per slot, and selections made in the game are saved
+
+New slots `mtrsignage_exit` and `mtrsignage_exit_stack`, so one sign can point to different exits in different slots.
+Fixed: since Minecraft 1.20 a screen is not initialised again when it comes back, which is where 0.1.3 stored the choice, so
+lines and platforms picked in the game for a slot were lost (slots written by script were fine).
+
 ## 0.1.3 — exit group and named picker
 
 Selecting C keeps a single C group badge followed by C1/C2 and their own destinations, without duplicate small codes.
@@ -56,10 +62,12 @@ Registered through `assets/mtr/mtr_custom_resources.json` (MTR merges every pack
 |---|---|
 | `mtrsignage_line` / `_flipped` | MTR's `line` slot, but with this slot's own route colours |
 | `mtrsignage_platform` / `_flipped` | MTR's `platform` slot (roundel + destination) with this slot's own platforms |
-| `mtrsignage_platform_id` | only the platform roundel(s) with the number, route-coloured (MTR `getDirectionArrow` at aspect 1) |
+| `mtrsignage_platform_id` | only the platform roundel(s) with the number, route-coloured (MTR `getDirectionArrow` at aspect 1); several platforms stand side by side like exit letters |
+| `mtrsignage_exit` / `_flipped` | MTR's `exit_letter` slot with this slot's own exits, side by side (one exit also shows its destination) |
+| `mtrsignage_exit_stack` / `_flipped` | this slot's own exits below each other, one row each with its destination |
 
 - The slot's selection is stored in that slot's per-slot text `custom_text_<i>` as comma-separated ids
-  (route colours for lines, platform ids for platforms). `RailwaySignTextDataMixin` makes MTR keep that text for our slots.
+  (route colours for lines, platform ids for platforms, MTR's exit codes for exits: `A1` = 0x4131 = 16689). `RailwaySignTextDataMixin` makes MTR keep that text for our slots.
 - In the sign screen, picking one of these slots opens MTR's list selector for that slot only (`RailwaySignScreenMixin`).
 - Writing signs by script: e.g. `sign_length1:"mtrsignage_line",custom_text_1:"5358661,1787"`.
 

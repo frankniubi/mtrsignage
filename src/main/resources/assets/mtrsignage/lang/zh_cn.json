@@ -1,7 +1,10 @@
 {
 	"block.mtrsignage.exit_board": "出口展板",
-	"sign.mtrsignage.line": "路线|Line",
-	"sign.mtrsignage.platform": "月台|Platform",
+	"sign.mtrsignage.line": "独立路线|This Slot: Line",
+	"sign.mtrsignage.platform": "独立月台|This Slot: Platform",
+	"sign.mtrsignage.platform_id": "仅月台编号|Platform No.",
+	"sign.mtrsignage.exit": "独立出口|This Slot: Exit",
+	"sign.mtrsignage.exit_stack": "独立出口列表|This Slot: Exit List",
 	"gui.mtrsignage.exit_board.title": "出口展板",
 	"gui.mtrsignage.exit_board.width": "宽（方块）",
 	"gui.mtrsignage.exit_board.height": "高（方块）",

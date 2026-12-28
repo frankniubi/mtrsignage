@@ -5,7 +5,11 @@
 		{"id": "mtrsignage_line_flipped", "textureResource": "mtr:textures/block/sign/line.png", "customText": "sign.mtrsignage.line", "small": true, "flipCustomText": true},
 		{"id": "mtrsignage_platform", "textureResource": "mtr:textures/block/sign/platform.png", "customText": "sign.mtrsignage.platform", "small": true, "flipCustomText": false},
 		{"id": "mtrsignage_platform_flipped", "textureResource": "mtr:textures/block/sign/platform.png", "customText": "sign.mtrsignage.platform", "small": true, "flipCustomText": true},
-		{"id": "mtrsignage_platform_id", "textureResource": "mtrsignage:textures/sign/platform_id.png", "small": true, "flipTexture": false}
+		{"id": "mtrsignage_platform_id", "textureResource": "mtrsignage:textures/sign/platform_id.png", "customText": "sign.mtrsignage.platform_id", "small": true, "flipCustomText": false},
+		{"id": "mtrsignage_exit", "textureResource": "mtr:textures/block/sign/exit_letter.png", "customText": "sign.mtrsignage.exit", "small": true, "flipCustomText": false},
+		{"id": "mtrsignage_exit_flipped", "textureResource": "mtr:textures/block/sign/exit_letter.png", "customText": "sign.mtrsignage.exit", "small": true, "flipCustomText": true},
+		{"id": "mtrsignage_exit_stack", "textureResource": "mtrsignage:textures/sign/exit_stack.png", "customText": "sign.mtrsignage.exit_stack", "small": true, "flipCustomText": false},
+		{"id": "mtrsignage_exit_stack_flipped", "textureResource": "mtrsignage:textures/sign/exit_stack.png", "customText": "sign.mtrsignage.exit_stack", "small": true, "flipCustomText": true}
 	],
 	"rails": [],
 	"objects": [],

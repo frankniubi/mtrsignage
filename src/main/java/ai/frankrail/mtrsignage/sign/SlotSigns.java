@@ -6,7 +6,7 @@ import javax.annotation.Nullable;
 import java.util.stream.Collectors;
 
 /**
- * Railway sign slots that keep their own line / platform selection instead of the sign-wide {@code selected_ids}.
+ * Railway sign slots that keep their own line / platform / exit selection instead of the sign-wide {@code selected_ids}.
  * The selection is stored in the slot's per-slot text ({@code custom_text_<i>}) as comma-separated ids.
  */
 public final class SlotSigns {
@@ -16,16 +16,28 @@ public final class SlotSigns {
 	public static final String PLATFORM = "mtrsignage_platform";
 	public static final String PLATFORM_FLIPPED = "mtrsignage_platform_flipped";
 	public static final String PLATFORM_ID = "mtrsignage_platform_id";
+	public static final String EXIT = "mtrsignage_exit";
+	public static final String EXIT_FLIPPED = "mtrsignage_exit_flipped";
+	public static final String EXIT_STACK = "mtrsignage_exit_stack";
+	public static final String EXIT_STACK_FLIPPED = "mtrsignage_exit_stack_flipped";
 
 	private SlotSigns() {
 	}
 
 	public static boolean isSlotSign(@Nullable String signId) {
-		return LINE.equals(signId) || LINE_FLIPPED.equals(signId) || PLATFORM.equals(signId) || PLATFORM_FLIPPED.equals(signId) || PLATFORM_ID.equals(signId);
+		return isLine(signId) || isExit(signId) || isPlatformId(signId) || PLATFORM.equals(signId) || PLATFORM_FLIPPED.equals(signId);
 	}
 
 	public static boolean isLine(@Nullable String signId) {
 		return LINE.equals(signId) || LINE_FLIPPED.equals(signId);
+	}
+
+	public static boolean isExit(@Nullable String signId) {
+		return EXIT.equals(signId) || EXIT_FLIPPED.equals(signId) || isExitStack(signId);
+	}
+
+	public static boolean isExitStack(@Nullable String signId) {
+		return EXIT_STACK.equals(signId) || EXIT_STACK_FLIPPED.equals(signId);
 	}
 
 	public static boolean isPlatformId(@Nullable String signId) {
@@ -45,6 +57,10 @@ public final class SlotSigns {
 			return "platform";
 		} else if (PLATFORM_FLIPPED.equals(signId)) {
 			return "platform_flipped";
+		} else if (EXIT.equals(signId) || EXIT_STACK.equals(signId)) {
+			return "exit_letter";
+		} else if (EXIT_FLIPPED.equals(signId) || EXIT_STACK_FLIPPED.equals(signId)) {
+			return "exit_letter_flipped";
 		} else {
 			return null;
 		}
